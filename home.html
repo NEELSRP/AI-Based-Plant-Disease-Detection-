@@ -1,0 +1,30 @@
+venv\Scripts\activate
+
+File	Purpose
+app.py	Main website
+train.py	Train AI model
+predict.py	Predict plant disease
+disease_info.py	Disease information
+requirements.txt	Required libraries
+README.md	Project documentation
+
+api of \\import kagglehub
+
+# Download latest version
+path = kagglehub.dataset_download("emmarex/plantdisease")
+
+print("Path to dataset files:", path)
+
+
+KGAT_01a3ca18c087df8b2b5e4121987bf48f
+
+
+To use this token, set the KAGGLE_API_TOKEN environment variable:
+
+export KAGGLE_API_TOKEN=KGAT_01a3ca18c087df8b2b5e4121987bf48f
+Or save it to ~/.kaggle/access_token, where the client will read it automatically:
+
+mkdir -p ~/.kaggle && echo KGAT_01a3ca18c087df8b2b5e4121987bf48f > ~/.kaggle/access_token && chmod 600 ~/.kaggle/access_token
+Then you can use the client as follows:
+
+kaggle competitions list
